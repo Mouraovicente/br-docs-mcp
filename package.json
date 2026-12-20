@@ -14,11 +14,11 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "tsrs",
     "dev": "tsx watch src/index.ts",
     "test": "vitest run",
     "test:watch": "vitest",
-    "type-check": "tsc --noEmit",
+    "type-check": "tsrs --noEmit",
     "prepublishOnly": "npm run type-check && npm test && npm run build"
   },
   "keywords": [
@@ -37,8 +37,8 @@
   },
   "devDependencies": {
     "@types/node": "^20.10.0",
-    "typescript": "^5.3.3",
-    "vitest": "^4.1.12",
-    "tsx": "^4.7.0"
+    "tsrs": "^7.1.0",
+    "tsx": "^4.7.0",
+    "vitest": "^4.1.12"
   }
 }
